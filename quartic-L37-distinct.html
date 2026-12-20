@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quartic Polynomial (L = 37) – Distinct Positive Primes</title>
+<meta name="description" content="Paolo Borghi’s monic quartic with 37 distinct positive prime values at consecutive integers, with exact verification and Zenodo reference.">
+<style>
+:root{color-scheme:light dark;--bg:#f4f7fc;--card:#fff;--ink:#17243a;--muted:#4a5b74;--line:#dbe4f0;--accent:#174f9c;--pale:#eaf2fe}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1725;--card:#172335;--ink:#eff5ff;--muted:#b8c5db;--line:#3a4b64;--accent:#9ac8ff;--pale:#223653}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main,nav{max-width:980px;margin:auto;padding:0 20px}nav{display:flex;flex-wrap:wrap;gap:8px 20px;padding-top:22px;padding-bottom:12px}
+a{color:var(--accent);text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+header,section{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:0 0 16px;padding:clamp(16px,4vw,36px)}
+header{border-top:4px solid var(--accent)}h1,h2{line-height:1.17;margin:0 0 .58em}h1{font-size:clamp(1.9rem,5vw,3rem)}h2{font-size:clamp(1.3rem,3vw,1.7rem)}
+p{margin:.65em 0}.meta,.subtle{color:var(--muted)}.kicker{color:var(--accent);font-weight:700;letter-spacing:.07em;font-size:.8rem;text-transform:uppercase}
+.formula,pre{background:var(--pale);border-radius:9px;padding:14px;overflow:auto}.formula{font-size:clamp(1rem,3vw,1.25rem);font-family:Georgia,serif}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin-top:16px}.stats div{padding:10px;border:1px solid var(--line);border-radius:8px}.stats strong{display:block;color:var(--accent);font-size:1.3rem}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid var(--line);padding:5px 12px}th:first-child{text-align:left}caption{text-align:left;color:var(--muted);padding:8px 0}
+summary{font-weight:650;cursor:pointer;color:var(--accent)}code{font:0.91em ui-monospace,monospace}footer{margin:0 0 28px;color:var(--muted)}
+</style></head>
+<body><nav aria-label="Project navigation"><a href="./">Prime-generating polynomials</a><a href="genealogy_theorem.html">Genealogy theorem</a><a href="cubic-L33.html">Cubic L33</a></nav>
+<main><header><p class="kicker">Monic quartic · L = 37</p><h1>A Monic Quartic with 37 Distinct Positive Prime Values</h1>
+<p class="meta">Paolo Borghi · Independent mathematician</p>
+<p class="formula">P(n) = n⁴ − 61n³ + 1252n² − 9514n + 30139</p>
+<div class="stats"><div><strong>0–36</strong>Consecutive inputs</div><div><strong>37</strong>Positive primes</div><div><strong>37</strong>Distinct values</div></div>
+<p>The sequence uses the values of <i>P</i> directly, not their absolute values. This is a different polynomial from the <a href="quartic-L37.html">other quartic L37</a>, which has 36 distinct values.</p></header>
+<section><h2>Termination at both ends</h2><p><strong>P(−1) = 40,967 = 71 × 577</strong><br><strong>P(37) = 176,437 = 53 × 3,329</strong></p><p>Both neighbours are composite, so this block cannot be extended at either end for this polynomial. This does not establish an upper bound for all monic quartics.</p></section>
+<section><h2>Prime sequence</h2><p>The least value in the block is <strong>6,247</strong> at <i>n</i> = 6.</p>
+<details open><summary>All 37 values</summary><table><caption>Values of P(n), ordered by input</caption><thead><tr><th scope="col">n</th><th scope="col">P(n)</th></tr></thead><tbody><tr><th scope="row">0</th><td>30,139</td></tr>
+<tr><th scope="row">1</th><td>21,817</td></tr>
+<tr><th scope="row">2</th><td>15,647</td></tr>
+<tr><th scope="row">3</th><td>11,299</td></tr>
+<tr><th scope="row">4</th><td>8,467</td></tr>
+<tr><th scope="row">5</th><td>6,869</td></tr>
+<tr><th scope="row">6</th><td>6,247</td></tr>
+<tr><th scope="row">7</th><td>6,367</td></tr>
+<tr><th scope="row">8</th><td>7,019</td></tr>
+<tr><th scope="row">9</th><td>8,017</td></tr>
+<tr><th scope="row">10</th><td>9,199</td></tr>
+<tr><th scope="row">11</th><td>10,427</td></tr>
+<tr><th scope="row">12</th><td>11,587</td></tr>
+<tr><th scope="row">13</th><td>12,589</td></tr>
+<tr><th scope="row">14</th><td>13,367</td></tr>
+<tr><th scope="row">15</th><td>13,879</td></tr>
+<tr><th scope="row">16</th><td>14,107</td></tr>
+<tr><th scope="row">17</th><td>14,057</td></tr>
+<tr><th scope="row">18</th><td>13,759</td></tr>
+<tr><th scope="row">19</th><td>13,267</td></tr>
+<tr><th scope="row">20</th><td>12,659</td></tr>
+<tr><th scope="row">21</th><td>12,037</td></tr>
+<tr><th scope="row">22</th><td>11,527</td></tr>
+<tr><th scope="row">23</th><td>11,279</td></tr>
+<tr><th scope="row">24</th><td>11,467</td></tr>
+<tr><th scope="row">25</th><td>12,289</td></tr>
+<tr><th scope="row">26</th><td>13,967</td></tr>
+<tr><th scope="row">27</th><td>16,747</td></tr>
+<tr><th scope="row">28</th><td>20,899</td></tr>
+<tr><th scope="row">29</th><td>26,717</td></tr>
+<tr><th scope="row">30</th><td>34,519</td></tr>
+<tr><th scope="row">31</th><td>44,647</td></tr>
+<tr><th scope="row">32</th><td>57,467</td></tr>
+<tr><th scope="row">33</th><td>73,369</td></tr>
+<tr><th scope="row">34</th><td>92,767</td></tr>
+<tr><th scope="row">35</th><td>116,099</td></tr>
+<tr><th scope="row">36</th><td>143,827</td></tr></tbody></table></details></section>
+<section><h2>Verification</h2><p>Evaluate the polynomial exactly at each input. Trial division up to the integer square root proves primality here; a set check then verifies that none of the values repeats.</p>
+<details><summary>Reproduce the verification in Python</summary><pre><code>from math import isqrt
+
+def P(n):
+    return (((n - 61) * n + 1252) * n - 9514) * n + 30139
+
+def is_prime(x):
+    return x &gt; 1 and all(x % d for d in range(2, isqrt(x) + 1))
+
+values = [P(n) for n in range(37)]
+assert all(is_prime(x) for x in values)
+assert len(set(values)) == 37
+assert P(-1) == 71 * 577
+assert P(37) == 53 * 3329</code></pre></details></section>
+<section><h2>Translation genealogy</h2><p>The canonical parent is <strong>P(n + 1)</strong>, with 36 consecutive distinct positive prime values. For each length <i>k</i> from 1 to 37, the corresponding ancestor is <strong>P(n + 37 − k)</strong>. Its right-hand endpoint at <i>n</i> = <i>k</i> is the same composite, 176,437. The original L37 has no left extension because P(−1) is composite.</p></section>
+<section><h2>Publication</h2><p>Paolo Borghi (2026), <cite>A Monic Quartic Polynomial with 37 Distinct Positive Prime Values at Consecutive Integers</cite>. Zenodo.</p><p><a href="https://doi.org/10.5281/zenodo.25390816">DOI: 10.5281/zenodo.25390816</a></p></section>
+<footer>Paolo Borghi · Prime-generating polynomials</footer></main></body></html>
